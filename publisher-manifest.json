@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "87a3467a7284514c9c5b6eee",
+  "owner": "cqbuwhkptvc",
+  "repo": "page-4810b53dacce2514d50b0ca6",
+  "title": "KyCloud",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4810b53dacce2514d50b0ca6",
+      "a": "KyCloud",
+      "b": "clash verge服务商官网",
+      "entity": "KyCloud",
+      "brand": "KyCloud",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3aa0a1738f54f40c0eb7bccf97a787f26ab7fec7d1176ec9fce298cd3fd80ce5",
+      "content": {
+        "primary_entity": "KyCloud",
+        "keyword1": "KyCloud",
+        "keyword2": "clash verge服务商官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择适配客户端，移动端与桌面端配置方式不同，订阅导入后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐开始连接",
+          "AI_DESCRIPTION": "，KyCloud 提供基础版、旗舰版与团队版三档方案，分别覆盖 100GB、300GB 与 1000GB 月流量，设备数从 3 台到 20 台，年付均为十个月价格。旗舰版含 IPLC 专线与流媒体解锁，团队版支持企业定制路由。选择套餐时先看设备数量与月流量，再按客户端文档导入订阅。",
+          "AI_FEATURES_INTRO": "从设备数量、流量配额与订阅周期三个角度整理套餐差异。",
+          "AI_FEATURES_TITLE": "套餐选择参考",
+          "AI_FEATURE_TEXT_1": "基础版月付 ¥15、年付 ¥150，含 100GB 流量与 3 台设备，适合个人日常浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版月付 ¥35、年付 ¥350，含 300GB 流量、5 台设备与 IPLC 专线，适合多设备与游戏加速。",
+          "AI_FEATURE_TEXT_3": "团队版月付 ¥85、年付 ¥850，含 1000GB 流量与 20 台设备，适合小团队协作与定制路由。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TITLE_2": "专线与加速优化",
+          "AI_FEATURE_TITLE_3": "团队定制方案",
+          "AI_GUIDE_INTRO": "选择服务、核对适配要求、按客户端文档配置订阅，三步完成接入。",
+          "AI_GUIDE_TITLE": "三步接入流程",
+          "AI_HERO_INTRO": "KyCloud 面向跨境访问场景提供多档订阅方案，覆盖个人与小型团队。按设备数量与月流量选择套餐，在对应客户端导入订阅后即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐覆盖日常与团队使用",
+          "AI_HIGHLIGHT_1": "基础版年付 ¥150，含 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线与流媒体解锁",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备与定制路由",
+          "AI_PLANS_INTRO": "三档套餐按流量与设备数划分，年付均为十个月价格，可按需对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版与团队版之间选定一档套餐。",
+          "AI_STEP_TEXT_2": "核对设备系统与客户端适配要求，确认订阅周期与同时在线设备数是否符合需要。",
+          "AI_STEP_TEXT_3": "依照所选客户端文档导入订阅信息，完成配置后连接使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "KyCloud 多档套餐连接",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "KyCloud 套餐如何区分？",
+          "AI_FAQ_ANSWER_1": "基础版月流量 100GB、3 台设备；旗舰版 300GB、5 台设备并含 IPLC 专线；团队版 1000GB、20 台设备，适合团队协作。",
+          "AI_FAQ_QUESTION_2": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_2": "三个版本的年付价格均为十个月月费，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FAQ_QUESTION_3": "订阅可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_3": "各套餐有对应的同时在线设备数上限，基础版 3 台、旗舰版 5 台、团队版 20 台，超出数量需升级套餐。",
+          "AI_FAQ_QUESTION_4": "如何导入订阅信息？",
+          "AI_FAQ_ANSWER_4": "在对应客户端内找到订阅配置入口，按照客户端文档提示粘贴订阅地址完成导入，不同客户端的菜单名称略有差异。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版适合企业或多成员共享使用，提供 1000GB 月流量、20 台设备、VIP 高带宽节点与专属客户经理支持。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "f66187372fc3df1454bf1cc35c96f26adc869f3b5f22ed3a5bd3f045f7574cdf",
+    "sitemap.xml": "3cde4d89c30bf89ee0333ea002b422d9805a206dcfd9b8bae5a6d8b8eb5b2b0b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "cbf9cb998e7c17fe5c0d4f8f7ca7928519b2bd329f80ed60052cf2dc6db07e5b"
+}
